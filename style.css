@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css?family=Roboto:300,700&display=swap');
+
+html, body {
+  margin: 0;
+  border: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+.header {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  background-color: cadetblue;
+}
+
+.title {
+  padding: 50px 25px;
+  text-align: center;
+  color: white;
+}
+
+h1 {
+  font-size: 3rem;
+  margin: 0;
+}
+
+h4 {
+  font-size: 1.5rem;
+  font-weight: 300;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Switch to 2-column layout at desktop size */
+@media (min-width: 960px) {
+  .header {
+    grid-template-columns: repeat(2, 1fr);
+    min-height: 100vh; /* optional: makes it fill screen */
+  }
+
+  .title {
+    text-align: left;
+    padding: 100px;
+  }
+
+  picture {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}

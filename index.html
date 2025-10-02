@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Picture This!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="title">
+      <h1>Picture This!</h1>
+      <h4>My Really Cool Blog Post</h4>
+    </div>
+
+    <picture>
+
+        <section>
+            <picture>
+               <source
+               srcset="./images/museum-landscape-640.jpg"
+               media="(min-width: 320px)" />
+               <source
+               srcset="./images/museum-landscape-960.jpg"
+               media="(min-width: 640px)" />
+               <source
+               srcset="./images/museum-landscape-1280.jpg"
+               media="(min-width: 900px)" />
+
+               <img src="./images/museum-landscape-960.jpg"
+                alt="placeholder">
+        </section>
+    </main>
+        <section>
+            <picture>
+               <source
+               srcset="./images/museum-landscape-640.jpg
+                       ./images/museum-landscape-960.jpg 2x
+                       ./images/museum-landscape-1280.jpg 3x"
+               media="(min-width: 640px)" />
+
+               <img src="./images/museum-landscape-960.jpg"
+                alt="placeholder">
+        </section>
+</body>
+</html>
+
+    </picture>
+
+  </header>
+</body>
+</html>
